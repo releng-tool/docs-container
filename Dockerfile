@@ -30,6 +30,7 @@ RUN apt-get update && apt-get install -y \
     myst-parser \
     pygments \
     sphinx \
+    sphinx-copybutton \
     sphinx-inline-tabs \
     sphinx-intl \
     # cleanup
